@@ -33,39 +33,15 @@
 
 <div id="root"></div>
 
-<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@1.90.0/dist/umd/lucide.min.js" integrity="sha384-agdaJZ40RWF2ceW4PY7v+bgPTdlqyTrv+CpliBC/sSaIHVZcGNMl8rn+DUm9m/nF" crossorigin="anonymous"></script>
 
-<script type="text/babel" src="components/Shared.jsx"></script>
-<script type="text/babel" src="components/ParticlesBg.jsx"></script>
-<script type="text/babel" src="components/Shaders.jsx"></script>
-<script type="text/babel" src="components/Home.jsx"></script>
+<script src="js/components/Shared.js"></script>
+<script src="js/components/ParticlesBg.js"></script>
+<script src="js/components/Shaders.js"></script>
+<script src="js/components/Home.js"></script>
 
-<script type="text/babel">
-const { useEffect } = React;
-function HomePage() {
-  useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
-  return (
-    <>
-      <Header active="index.html" />
-      <main>
-        <HeroSplit />
-        <LogoStrip />
-        <ProblemSection />
-        <ServicesSection />
-        <ImpactSection />
-        <ProcessSection />
-        <NewsletterSection />
-        <CTASection />
-      </main>
-      <Footer />
-      <WhatsAppFloat />
-    </>
-  );
-}
-ReactDOM.createRoot(document.getElementById('root')).render(<HomePage />);
-</script>
+<script src="js/pages/index.js"></script>
 </body>
 </html>

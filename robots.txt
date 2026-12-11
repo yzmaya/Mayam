@@ -1,0 +1,32 @@
+# MAYAM · https://mayam.lat
+# Permitimos buscadores y asistentes de IA (ChatGPT, Claude, Perplexity, Gemini)
+# para que el sitio aparezca en búsquedas y en respuestas generadas por IA.
+
+User-agent: *
+Allow: /
+Disallow: /edicion
+Disallow: /gestor
+Disallow: /index-print
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://mayam.lat/sitemap.xml

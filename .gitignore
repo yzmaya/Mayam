@@ -5,3 +5,4 @@ screenshots/
 .claude/
 supabase/.temp/
 uploads/
+node_modules/

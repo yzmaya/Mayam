@@ -1,0 +1,22 @@
+# MAYAM
+
+> MAYAM es una empresa mexicana de inteligencia artificial aplicada: 10 años haciendo software y 4 implementando IA. Diseña, integra y opera agentes para WhatsApp, capacitación corporativa, maquila de video con IA y consultoría estratégica para empresas en México y Latinoamérica.
+
+Enfoque: IA accesible y medible para empresas mexicanas. Primero entendemos la operación, luego implementamos a la medida (flujos, gobierno de datos e integraciones reales) y después acompañamos y medimos hasta que la solución funciona sola.
+
+## Servicios
+
+- [Agentes para WhatsApp](https://mayam.lat/agentes-whatsapp): agentes conversacionales multimodales para WhatsApp Business (texto, audio, video, PDF e imagen). Atienden clientes, califican prospectos, dan seguimiento, generan facturas y envían correos 24/7, conectados al CRM.
+- [Maquila de video con IA](https://mayam.lat/maquila-video): producción audiovisual con IA generativa para agencias de marketing, casas productoras y marcas, con casos documentados en el sector automotriz. También capacitamos a equipos internos.
+- [Capacitación en IA](https://mayam.lat/capacitacion): talleres, conferencias y programas in-company para personal operativo, ejecutivo y directivo, con AI Coaches que acompañan la adopción dentro de la empresa.
+- [Consultoría en IA](https://mayam.lat/consultoria): recomendación de herramientas, evaluación de límites técnicos y éticos, y hoja de ruta para proyectos de IA con foco en retorno de inversión.
+
+## Empresa
+
+- [Nosotros](https://mayam.lat/nosotros): quiénes somos y cómo trabajamos.
+- [Contacto](https://mayam.lat/contacto): diagnósticos sin costo, llamadas exploratorias y propuestas a medida. Correo: contacto@mayam.lat
+
+## Blog
+
+- [Blog de MAYAM](https://mayam.lat/blog): análisis sobre inteligencia artificial, liderazgo tecnológico y estrategia empresarial para líderes en México y Latinoamérica. Publicación constante desde mayo de 2026.
+- [Mapa del sitio con todos los artículos](https://mayam.lat/sitemap.xml)
