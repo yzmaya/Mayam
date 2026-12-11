@@ -1,6 +1,5 @@
 const SUPABASE_URL  = 'https://wbujrdnolbdcleejnrft.supabase.co';
 const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndidWpyZG5vbGJkY2xlZWpucmZ0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk3MTUzNTUsImV4cCI6MjA5NTI5MTM1NX0.vkzxEe7tvbXwQOOYGYKEJbsXQ-HOAobxnB-PRxOpkCc';
-const COMPANY_CODE  = 'Ym89$a!us';
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON);
 const ALLOWED_DOMAIN = '@mayam.lat';
 const isAllowedEmail = (email) => email.trim().toLowerCase().endsWith(ALLOWED_DOMAIN);
@@ -48,7 +47,7 @@ function Field({ label, type, value, onChange, placeholder, icon, hint, required
 }
 
 function GestorPage() {
-  const [form, setForm] = useState({ nombre: '', email: '', password: '', confirm: '', code: '' });
+  const [form, setForm] = useState({ nombre: '', email: '', password: '', confirm: '' });
   const [status, setStatus] = useState(null);
   const [errorMsg, setErrorMsg] = useState('');
   const [otp, setOtp] = useState('');
@@ -64,10 +63,6 @@ function GestorPage() {
 
     if (!isAllowedEmail(form.email)) {
       setErrorMsg('Solo se pueden crear cuentas con correo ' + ALLOWED_DOMAIN + '.');
-      return;
-    }
-    if (form.code !== COMPANY_CODE) {
-      setErrorMsg('El código de empresa no es válido. Verifica con tu coordinador MAYAM.');
       return;
     }
     if (form.password.length < 8) {
@@ -238,12 +233,6 @@ function GestorPage() {
                 label="Confirmar contraseña" type="password" icon="lock"
                 value={form.confirm} onChange={v => set('confirm', v)}
                 placeholder="Repite la contraseña" required
-              />
-              <Field
-                label="Código de empresa" type="password" icon="key"
-                value={form.code} onChange={v => set('code', v)}
-                placeholder="••••••••••" required
-                hint="Proporcionado por tu coordinador MAYAM"
               />
 
               {errorMsg && (
